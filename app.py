@@ -37,6 +37,7 @@ def agregar_cliente():
     if id_cliente in clientes:
         return jsonify({"error": "Cliente ya existe"}), 400
     
+    nuevo_cliente["id"] = id_cliente
     clientes[id_cliente] = nuevo_cliente
     return jsonify(nuevo_cliente), 201
 
